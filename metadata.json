@@ -1,0 +1,6 @@
+{
+  "name": "Tillmark — Retail Billing & Receipt Generator",
+  "description": "Fast point-of-sale billing counter, product catalog, sales ledger, and printable itemized receipt generator for small retailers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
